@@ -1,1 +1,1 @@
-Welcome to the valimate wiki!
+Welcome to the Valimate wiki!
