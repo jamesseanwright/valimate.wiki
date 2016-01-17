@@ -1,5 +1,3 @@
-# Contributing
-
 I hope that you find Valimate useful. All contributions are appreciated an encouraged, and are reviewed and accepted via GitHub's pull request mechanism.
 
 
