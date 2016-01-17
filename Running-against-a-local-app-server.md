@@ -1,5 +1,7 @@
 In a continuous integration scenario, it could be ideal validate your app server with the latest code changes. If this server is developed in Node.js, then you can use the [Valimate Notifier](https://github.com/jamesseanwright/valimate-notifier) module to defer the execution of tests until the server has started up and is ready to serve HTML.
 
+Install the module in your terminal with `npm i --save valimate-notifier`
+
 In the valimate.json file, set the `localAppServer` to point to your server's entry script:
 
 ```
