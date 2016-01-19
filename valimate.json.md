@@ -15,7 +15,7 @@ Valimate is configured on a per-project basis via the valimate.json config file.
 
 Here are all the supported options. Default values are specified in (parentheses):
 
-* ### `url (undefined)`
+* ### `urls (undefined)`
 The URLs to be validated against the remote Nu Checker instance. Valimate will bork if this option isn't specified.
 
 * ### `failHard (true)`
