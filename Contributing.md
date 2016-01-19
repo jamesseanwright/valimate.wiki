@@ -11,4 +11,4 @@ Once you've forked and cloned the project, run `npm i` to install the developmen
 For optimal organisation, please:
 
 * lowercase your branch names and use hyphens for token separation
-* use the branch name prefix `feature/` for new features, or `issue` for issues
+* use the branch name prefix `feature/` for new features, or `issue/` for issues
