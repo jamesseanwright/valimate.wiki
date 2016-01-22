@@ -40,4 +40,4 @@ Upon running the `valimate` CLI, your app server will be started as a child proc
 
 If your app server has not been started by Valimate (e.g. running in production), then this method will do nothing.
 
-I run Valimate against my personal website using a local process running on Travis CI. See [this build](https://travis-ci.org/jamesseanwright/jamesswright.co.uk/builds/104148616) for an example of how it looks.
+I run Valimate against my [personal website](https://github.com/jamesseanwright/jamesswright.co.uk/blob/master/valimate.json) using a local process running on Travis CI. See [this build](https://travis-ci.org/jamesseanwright/jamesswright.co.uk/builds/104148616) for an example of how it looks.
