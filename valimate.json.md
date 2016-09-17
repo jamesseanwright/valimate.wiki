@@ -25,4 +25,4 @@ If any of the URLs serve invalid markup, Valimate will exit with a status code o
 The Nu validator instance to which Valimate sends markup
 
 * ### `localAppServer (null)`
-One can test the HTML served by a local Node.js instance by setting the path to the entry point (e.g. `'server.js'`). See the [Running against a local app server](https://github.com/jamesseanwright/valimate/wiki/Running-against-a-local-app-server) wiki page for more details.
+One can test the HTML served by a local Node.js instance by setting the path to the entry point, as well as specifying any required environment variables. See the [Running against a local app server](https://github.com/jamesseanwright/valimate/wiki/Running-against-a-local-app-server) wiki page for more details.
