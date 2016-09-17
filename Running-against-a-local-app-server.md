@@ -2,11 +2,17 @@ In a continuous integration scenario, it could be ideal validate your app server
 
 Install the module in your terminal with `npm i --save valimate-notifier`
 
-In the valimate.json file, set the `localAppServer` to point to your server's entry script:
+In the valimate.json file, set the `localAppServer` to point to your server's entry script. You can also use the `env` property to pass environment variables to the process as key-value pairs:
 
 ```
 {
-	"localAppServer": "app.js",
+	"localAppServer": {
+		"entryPoint": "app.js",
+
+		"env": {
+			"TEST": "true"
+		}
+	},
 
 	"urls": [
 		"http://localhost:8081/"
