@@ -6,17 +6,17 @@ In the valimate.json file, set the `localAppServer` to point to your server's en
 
 ```
 {
-	"localAppServer": {
-		"entryPoint": "app.js",
+  "localAppServer": {
+    "entryPoint": "app.js",
 
-		"env": {
-			"TEST": "true"
-		}
-	},
+    "env": {
+      "TEST": "true"
+    }
+  },
 
-	"urls": [
-		"http://localhost:8081/"
-	]
+  "urls": [
+    "http://localhost:8081/"
+  ]
 }
 ```
 
@@ -33,13 +33,12 @@ const htmlBuilder = require('./view/htmlBuilder');
 const PORT = 8081;
 
 dataService.someAsyncOperation().then(data => {
-	http.createServer((req, res) => {
-		res.end(htmlBuilder(data), 'utf-8');
-	}).listen(PORT, () => {
-		notifyValimate(true);
-	});
+  http.createServer((req, res) => {
+    res.end(htmlBuilder(data), 'utf-8');
+  }).listen(PORT, () => {
+    notifyValimate(true);
+  });
 }).catch(e => notifyValimate(false));
-
 ```
 
 Upon running the `valimate` CLI, your app server will be started as a child process, and killed when testing is complete.
