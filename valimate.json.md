@@ -1,12 +1,12 @@
 Valimate is configured on a per-project basis via the valimate.json config file. This must reside in the root directory of your project. A simple configuration might look like this:
 
-```
+```js
 {
-	"urls": [
-		"http://jamesswright.co.uk/",
-		"http://jamesswright.co.uk/about-me",
-		"http://jamesswright.co.uk/skills"
-	]
+  "urls": [
+    "http://jamesswright.co.uk/",
+    "http://jamesswright.co.uk/about-me",
+    "http://jamesswright.co.uk/skills"
+  ]
 }
 ```
 
