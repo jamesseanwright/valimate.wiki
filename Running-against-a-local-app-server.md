@@ -4,7 +4,7 @@ Install the module in your terminal with `npm i --save valimate-notifier`
 
 In the valimate.json file, set the `localAppServer` to point to your server's entry script. You can also use the `env` property to pass environment variables to the process as key-value pairs:
 
-```
+```js
 {
   "localAppServer": {
     "entryPoint": "app.js",
@@ -22,7 +22,7 @@ In the valimate.json file, set the `localAppServer` to point to your server's en
 
 Then use the Valimate Notifier module to notify Valimate when the server is ready to be validated. The module exports a fuction which accepts one argument; a truthy value suggests that start up was successful, whereas a falsy value suggests failure, causing Valimate to exit:
 
-```
+```js
 'use strict';
 
 const http = require('http');
